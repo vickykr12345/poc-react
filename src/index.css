@@ -1,0 +1,16 @@
+@import "tailwindcss";
+:root {
+  --primary: #5c4d91;
+  --secondary: #d868c0;
+  --text: 'Urbanist', sans-serif;
+}
+.text1{
+    font-family: var(--text);
+}
+.bg-primary {
+  background-color: var(--primary);
+}
+
+.text-secondary {
+  color: var(--secondary);
+}
